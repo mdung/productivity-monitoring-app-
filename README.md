@@ -75,6 +75,12 @@ npm start
 
 See [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md) for detailed API documentation.
 
+## GitHub Repository
+
+The project is ready to be pushed to GitHub. See [GITHUB_SETUP.md](GITHUB_SETUP.md) for instructions.
+
+Repository URL: https://github.com/mdung/productivity-monitoring-app
+
 ## License
 
 MIT License
